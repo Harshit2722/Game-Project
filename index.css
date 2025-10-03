@@ -1,0 +1,47 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 0;
+}
+
+
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 280px;
+    
+    width: 520px;
+    background-color: rgba(137, 232, 245, 0.295);
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    width: 300px;
+
+
+    
+}
+
+.mole{
+    background-color: rgba(128, 128, 128, 0.79);
+    border-radius: 150px;
+    height: 80px;
+    width: 80px;
+    padding: 10pxpx;
+    cursor: pointer;
+}
+
+.mole:active{
+    background-color: green;
+}
+
+.mole:hover{
+    background-color: rgba(128, 128, 128, 0.905);
+}
+
+
